@@ -10,6 +10,7 @@ import android.widget.Toast
 import androidx.annotation.RequiresPermission
 import androidx.fragment.app.FragmentActivity
 import com.zx.library.AppUtils
+import com.zx.library.ext.toast
 import dagger.hilt.android.AndroidEntryPoint
 
 
@@ -26,6 +27,8 @@ class MainActivity : FragmentActivity() {
         } else {
             Toast.makeText(this, "网络不可用", Toast.LENGTH_SHORT).show()
         }
+
+        toast("测试Toast")
 
         val ivBaibing = findViewById<ImageView>(R.id.iv_baibing)
         val uri = Uri.parse("android.resource://com.example.testnavigation/${R.drawable.baibing}")

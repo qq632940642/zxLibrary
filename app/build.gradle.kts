@@ -85,6 +85,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 
     implementation(project(":zxlibrary"))
+//    implementation("com.github.qq632940642:zxLibrary:v1.0.0")
 }
 
 kapt {
